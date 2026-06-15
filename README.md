@@ -56,8 +56,8 @@ di folder notebooks/SKRIPSI/.
 
 ## Penulis
 
-[Rizky Bagas Kurniawan]
+[Rizky Bagas Kurniawan]  
 Departemen Fisika, Fakultas Sains dan Matematika, Universitas Diponegoro
 
-Pembimbing 1: [Dr. Pandji Triadyaksa, S.Si., M.Sc., F.Med.]
+Pembimbing 1: [Dr. Pandji Triadyaksa, S.Si., M.Sc., F.Med.]  
 Pembimbing 2: [Dr. Affi Nur Hidayah, S.Si, M.Si.]
