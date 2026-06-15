@@ -1,0 +1,104 @@
+# -- Credentials & environment ------------------------------------------
+.env
+*.env
+config_local.py
+secrets.py
+.secrets
+
+# -- Data SERS mentah (terlalu besar, tidak untuk publik) -----------------
+Data_SERS/
+data/raw/
+data/processed/
+
+# -- Output pipeline yang bisa digenerate ulang ----------------------------
+metadata.csv
+X_preprocessed.npy
+wavenumber_axis.npy
+
+# -- Split files -------------------------------------------------------------
+splits/
+*.json
+
+# -- Model tersimpan ----------------------------------------------------------
+models/saved/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# -- Output figures dan laporan ------------------------------------------------
+outputs/figures/
+reports/
+figures/
+
+# -- File numpy dan biner ----------------------------------------------------
+*.npy
+*.npz
+
+# -- Notebook checkpoints -----------------------------------------------------
+.ipynb_checkpoints/
+
+# -- Python cache ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# -- Virtual environment -----------------------------------------------------
+venv/
+env/
+.venv/
+ENV/
+
+# -- IDE settings ------------------------------------------------------------
+.vscode/settings.json
+.idea/
+*.code-workspace
+
+# -- Claude Code local config -------------------------------------------------
+.claude/
+
+# -- OS files -----------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# -- Log files -----------------------------------------------------------------
+*.log
+*.out
+
+# -- Pytest cache -------------------------------------------------------------
+.pytest_cache/
+
+# -- File internal Claude Code dan progress tracking -----------------------
+CLAUDE.md
+PROGRESS.md
+.claude/
+
+# -- Scope jurnal (bukan skripsi) -------------------------------------------
+notebooks/JURNAL/
+
+# -- Notebook diagnostik/eksploratif (bukan pipeline formal) ----------------
+notebooks/DIAGNOSTIK/
+
+# -- Helper scripts sementara (dibuat saat setup, bukan bagian pipeline) ----
+_patch_notebook.py
+_fix_nb_paths.py
+_gen_readme.py
+_clear_nb_outputs.py
+check_nb04_outputs.py
+create_nb04.py
+make_04[c-f].py
+
+# -- Hasil output dan file uji (tidak perlu di repo) --
+outputs/
+tests/
+
+# -- Script sementara dan arsip --
+create_nb05.py
+patch_nb04.py
+nb04_results.txt
+brainstorming data/
+scripts/arsip/
+scripts/
